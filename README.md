@@ -2,7 +2,7 @@
 
 An operations layer for autonomous agent fleets: a ticket hub (system of
 record), an ops agent that detects failures and applies governed fixes,
-an operator console, and a fleet manager for local model seats. MIT
+an operator console, and a fleet manager for local model seats. Apache-2.0
 licensed, self-hosted, no telemetry.
 
 **Status: pilot release (beta).** The core is tested (435 + 671
@@ -137,4 +137,4 @@ See also [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md),
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Apache-2.0 — see [LICENSE](LICENSE).

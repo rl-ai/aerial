@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "The governed read path for any agent over your private notes: sensitivity labels, citation-closure checks, refuse-by-default sanitization over MCP."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 dependencies = ["mcp>=1.2.0,<2"]
 
 [project.scripts]

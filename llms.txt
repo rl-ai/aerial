@@ -9,7 +9,7 @@ running on. Follow the steps in order. Every command is safe to re-run.
 An operations layer over your existing agent harness: a ticket hub (the
 system of record), an ops agent that detects failures and applies
 governed fixes, an operator console, built-in reporting, and fleet
-management for local model seats. MIT licensed, fully local, no telemetry.
+management for local model seats. Apache-2.0 licensed, fully local, no telemetry.
 
 ## Repo layout
 
