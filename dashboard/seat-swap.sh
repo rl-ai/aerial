@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# seat-swap — the Kimi/Qwen swap pair on the Pro 6000 (D2).
+# seat-swap — the Kimi/Qwen swap pair on the shared GPU (D2).
 #   seat-swap.sh kimi-on   : stop the Qwen container, restart Kimi with GPU offload
 #   seat-swap.sh qwen-on   : stop Kimi, restart the Qwen container
 #   seat-swap.sh status    : which model holds the seat
@@ -10,7 +10,7 @@ KIMI_UNIT="${AERIAL_KIMI_SERVICE_UNIT:-aerial-kimi.service}"
 QWEN_CONTAINER="${AERIAL_QWEN_CONTAINER:-aerial-qwen}"
 KIMI_MODEL="${AERIAL_KIMI_MODEL_PATH:-}"
 VENV="${AERIAL_SWAP_VENV:-python3}"
-# the swap-pair seat is the Pro 6000 = GPU 1 (GPU 0 holds DS on the Pro 5000)
+# the swap-pair seat is GPU 1 (GPU 0 holds DeepSeek)
 FREE_GIB=$(nvidia-smi --query-gpu=index,memory.free --format=csv,noheader,nounits \
            | awk -F', ' '$1 == 1 {print int($2/1024)}')
 

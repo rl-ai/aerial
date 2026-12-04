@@ -4,7 +4,7 @@ Each candidate is something seen in the scrapes: a repo, model, dataset, paper, 
 
 Score every candidate in the facts file, 1-5 each:
 - value: how much it would improve the operator's stack, analysis or projects if adopted or tracked
-- fit: how well it fits what already runs (local models on NVIDIA Blackwell GPUs, Python services, the hub, the scrapes)
+- fit: how well it fits what already runs (local models on NVIDIA GPUs, Python services, the hub, the scrapes)
 - effort: 5 = small to adopt or track, 1 = large
 - risk: 5 = low risk (licensing, security, maintenance), 1 = high
 - momentum: evidence it is rising (repeat trending appearances, adoption, releases)

@@ -19,7 +19,7 @@ from dashboard.followup import runner as rn                   # noqa: E402
 # Parsers (mocked tool output)
 # ---------------------------------------------------------------------------
 
-NVIDIA_SMI_OUT = "0, NVIDIA RTX PRO 6000, 40000, 98304\n1, NVIDIA RTX PRO 5000, 10000, 98304\n"
+NVIDIA_SMI_OUT = "0, NVIDIA GPU A, 40000, 98304\n1, NVIDIA GPU B, 10000, 98304\n"
 
 
 def test_parse_nvidia_smi():
@@ -31,7 +31,7 @@ def test_parse_nvidia_smi():
 
 def test_probe_gpus_uses_injected_run():
     gpus = oc.probe_gpus(run=lambda cmd: NVIDIA_SMI_OUT)
-    assert gpus[0]["name"] == "NVIDIA RTX PRO 6000"
+    assert gpus[0]["name"] == "NVIDIA GPU A"
 
 
 SS_OUT = "\n".join([
